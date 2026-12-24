@@ -4,64 +4,222 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BURL — Workshop Catalogue</title>
+  <meta name="description" content="節、割れ、反りを欠点ではなく構造として見る、飛騨の架空の木工房BURLの家具カタログ。椅子、低いテーブル、ベンチ、道具棚を、素材・価格・納期・寸法の並ぶ注文表で載せています。" />
+  <meta name="theme-color" content="#F5EDDE" />
+  <link rel="canonical" href="https://design.furniture-artisan.riumu.net/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%238B3829'/%3E%3Cg fill='none' stroke='%23F5EDDE' stroke-width='2'%3E%3Cpath d='M16 4.5c7.5-.5 11.500 4.500 11 11.500s-4.500 12-11.500 11.500S4.500 22 5 15.500 9 5 16 4.500z'/%3E%3Cpath d='M16.500 9.500c4.500 0 6.500 2.500 6 6.500s-2.500 7-7 6.500-6-3-5.500-7 2.500-6 6.500-6z'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2.500' fill='%23F5EDDE'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BURL — Workshop Catalogue" />
+  <meta property="og:description" content="節、割れ、反りを欠点ではなく構造として見る、飛騨の架空の木工房BURLの家具カタログ。" />
+  <meta property="og:url" content="https://design.furniture-artisan.riumu.net/" />
+  <meta property="og:image" content="https://design.furniture-artisan.riumu.net/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="生成りの紙に「BURL」の題字を大きく置き、下に木の工房の写真を載せた、家具カタログの表紙" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500&family=Outfit:wght@300;400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
-    :root { --bg:#F5EDDE; --fg:#1F1810; --rust:#8B3829; --moss:#485C38; --border:#C8BAA2; --muted:#6B5C4A; --font-serif:'DM Serif Display', Georgia, serif; --font-mono:'IBM Plex Mono', monospace; --font-sans:'Outfit', sans-serif; }
-    html { scroll-behavior:smooth; text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; }
-    body { background:var(--bg); color:var(--fg); font-family:var(--font-sans); line-height:1.65; overflow-x:hidden; }
-    a { color:inherit; text-decoration:none; } img { display:block; width:100%; height:100%; object-fit:cover; filter:sepia(.22) contrast(1.02); }
-    .masthead { padding:1rem clamp(1rem,4vw,3rem) 1.25rem; border-bottom:2px solid var(--fg); }
-    .mast-top { display:flex; justify-content:space-between; gap:1rem; font-family:var(--font-mono); font-size:.72rem; text-transform:uppercase; color:var(--muted); border-bottom:1px solid var(--border); padding-bottom:.65rem; }
-    .mast-main { display:grid; grid-template-columns:1fr auto 1fr; align-items:end; gap:1rem; padding-top:.7rem; }
-    .brand { font-family:var(--font-serif); font-size:clamp(4rem,14vw,13rem); line-height:.78; letter-spacing:-.04em; text-align:center; }
-    .mast-main p { font-family:var(--font-mono); font-size:.72rem; color:var(--muted); }
-    .mast-main p:last-child { text-align:right; }
-    .hero-editorial { padding:2rem clamp(1rem,4vw,3rem); display:grid; grid-template-columns:8fr 4fr; grid-template-areas:"main quote" "main suba" "subb suba"; gap:1rem; border-bottom:1px solid var(--border); }
-    .tile { border:1px solid var(--border); background:#eadcc8; overflow:hidden; }
-    .main-img { grid-area:main; min-height:620px; }
-    .quote { grid-area:quote; padding:1.4rem; display:flex; flex-direction:column; justify-content:space-between; font-family:var(--font-serif); font-size:clamp(2rem,4vw,4rem); line-height:.95; color:var(--rust); }
-    .sub-a { grid-area:suba; min-height:410px; }
-    .sub-b { grid-area:subb; min-height:260px; }
-    .section { padding:4rem clamp(1rem,4vw,3rem); border-bottom:1px solid var(--border); }
-    h2 { font-family:var(--font-serif); font-size:clamp(3rem,8vw,8rem); line-height:.85; letter-spacing:-.03em; margin-bottom:2rem; }
-    .process-grid { display:grid; grid-template-columns:1fr 1.1fr 1fr; gap:1rem; align-items:start; }
-    .process-grid p { color:var(--muted); }
-    .process-img { min-height:420px; border:1px solid var(--border); overflow:hidden; }
-    .catalog-list { border-top:2px solid var(--fg); font-family:var(--font-mono); }
-    .row { display:grid; grid-template-columns:90px 1.4fr 1fr 120px 140px 120px; gap:1rem; padding:1rem 0; border-bottom:1px solid var(--border); transition:background .15s; }
-    .row:hover { background:rgba(139,56,41,.08); }
-    .row.head { color:var(--rust); text-transform:uppercase; font-size:.72rem; }
+    :root {
+      --bg:#F5EDDE;       /* クラフト紙 */
+      --tile:#EADCC8;     /* 貼り込みの紙 */
+      --fg:#1F1810;       /* インク */
+      --muted:#6B5C4A;    /* 添え書きの文字 */
+      --rust:#8B3829;     /* 錆び赤：引用・小さな見出し・選んだ印 */
+      --moss:#485C38;     /* 苔緑：Makers の地 */
+      --on-moss:#DED8C8;  /* 苔緑の上の本文 */
+      --border:#C8BAA2;   /* 細い仕切り線だけ。文字には使わない */
+      --hover:rgb(139 56 41 / .08);
+      --edge:clamp(1rem,4vw,3rem);  /* 左右の余白 */
+      --sec:5rem;                   /* 節の上下の余白 */
+      --font-serif:'DM Serif Display', Georgia, serif; --font-mono:'IBM Plex Mono', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Yu Gothic', Meiryo, monospace; --font-sans:'Outfit', sans-serif;
+    }
+    html { text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased; }
+    body { background:var(--bg); color:var(--fg); font-family:var(--font-sans); line-height:1.65; line-break:strict; overflow-wrap:break-word; }
+    p { text-wrap:pretty; }
+    .ph { display:inline-block; }  /* 途中で折らない語のまとまり */
+    a { color:inherit; text-decoration:none; }
+    img { display:block; width:100%; height:100%; object-fit:cover; filter:sepia(.22) contrast(1.02); }
+    :focus-visible { outline:2px solid var(--rust); outline-offset:3px; }
+    .skip { position:absolute; z-index:1; top:.5rem; left:var(--edge); padding:.75rem 1.25rem; background:var(--fg); color:var(--bg); translate:0 -200%; transition:translate .2s; }
+    .skip:focus { translate:0; }
+
+    /* 頭：発行号の 1 行 → 題字と左右の耳 → 目次の 1 行。どれも上に固定しない */
+    .folio, .masthead { font-family:var(--font-mono); font-size:.75rem; line-height:1.25; color:var(--muted); }
+    .folio { display:flex; justify-content:space-between; gap:1rem; margin-inline:var(--edge); padding-block:1rem .65rem; border-bottom:1px solid var(--border); text-transform:uppercase; }
+    .masthead { display:grid; grid-template-columns:1fr auto 1fr; align-items:end; gap:1rem; padding:.7rem var(--edge) 1.25rem; border-bottom:2px solid var(--fg); }
+    .brand { font-family:var(--font-serif); font-weight:400; font-size:clamp(min(4rem,17.8vw),14vw,13rem); line-height:.78; letter-spacing:-.04em; color:var(--fg); }
+    .masthead p:last-child, .folio span:last-child { text-align:right; }
+    .masthead span { display:block; }
+    .toc { display:flex; margin-inline:var(--edge); border-bottom:1px solid var(--border); }
+    .toc a { flex:1 1 auto; display:grid; place-items:center; min-height:46px; font-family:var(--font-mono); font-size:.875rem; background:linear-gradient(var(--rust),var(--rust)) 0 100%/0 2px no-repeat; transition:background-size .25s cubic-bezier(.16,1,.3,1), background-color .1s, scale .1s; }
+    .toc a + a { border-left:1px solid var(--border); }
+    .toc a:is(:hover,:focus-visible) { background-size:100% 2px; }
+    .toc a:focus-visible { outline-offset:-4px; }
+    .toc a:active { background-color:var(--tile); scale:.97; }
+
+    .hero-editorial { padding:2rem var(--edge); display:grid; grid-template-columns:8fr 4fr; grid-template-rows:auto 1fr auto; grid-template-areas:"main quote" "main suba" "subb suba"; gap:1rem; border-bottom:1px solid var(--border); }
+    .tile { position:relative; border:1px solid var(--border); background:var(--tile); overflow:hidden; }
+    .tile img { position:absolute; inset:0; }
+    .main-img { grid-area:main; aspect-ratio:5/4; }
+    .quote { grid-area:quote; padding:1.4rem; font-family:var(--font-serif); font-size:clamp(2rem,4vw,4rem); line-height:1.02; color:var(--rust); }
+    .quote p { text-wrap:balance; }
+    .sub-a { grid-area:suba; }
+    .sub-a img { object-position:32% 86%; }
+    .sub-b { grid-area:subb; aspect-ratio:3/2; }
+
+    .section { padding:var(--sec) var(--edge); border-bottom:1px solid var(--border); }
+    h2 { font-family:var(--font-serif); font-weight:400; font-size:clamp(3rem,8vw,8rem); line-height:1.02; letter-spacing:-.03em; margin-bottom:2rem; }
+    .process-grid { display:grid; grid-template-columns:1fr 1.1fr 1fr; gap:1.5rem; }
+    .process-grid p { color:var(--muted); line-height:1.8; }
+    .process-grid p:last-child { align-self:end; }
+    .process-img { aspect-ratio:4/5; border:1px solid var(--border); background:var(--tile); overflow:hidden; }
+
+    /* 注文表：6 列の幅を全部の行で共有する */
+    .catalog-list { display:grid; grid-template-columns:repeat(6,auto); column-gap:1rem; border-top:2px solid var(--fg); font-family:var(--font-mono); text-align:left; }
+    .catalog-list :is(thead,tbody,tr) { display:grid; grid-column:1/-1; grid-template-columns:subgrid; }
+    .catalog-list tr { align-items:center; padding-block:1rem; border-bottom:1px solid var(--border); transition:background-color .2s, box-shadow .2s; }
+    .catalog-list tbody tr:hover { background-color:var(--hover); box-shadow:-.75rem 0 var(--hover), .75rem 0 var(--hover); }
+    .catalog-list th { font-size:.75rem; font-weight:400; text-transform:uppercase; color:var(--rust); }
+    .mat { display:flex; align-items:center; gap:.75rem; }
+
+    /* 素材の板。上の 1 枚だけ、合わせる素材（紐・鉄）になる行がある */
+    .stack { flex:none; display:grid; gap:1px; width:2.75rem; }
+    .stack i { height:7px; background:linear-gradient(transparent 45%,rgb(31 24 16/.16) 0 60%,transparent 0) var(--wood); box-shadow:inset 0 -1px rgb(31 24 16/.32); transform-origin:50% 100%; }
+    .stack i:nth-child(1) { margin-inline:1px 3px; }
+    .stack i:nth-child(2) { margin-inline:3px 0; }
+    .stack i:nth-child(3) { margin-inline:0 2px; }
+    .oak { --wood:#C8A165; } .walnut { --wood:#6A4630; } .chestnut { --wood:#A9754B; } .cedar { --wood:#BC7148; }
+    .oak i:first-child { background:repeating-linear-gradient(110deg,#E9DDC1 0 3px,#B79C69 0 4px); }
+    .walnut i { background:radial-gradient(circle at 28% 45%,#38220F 1.5px,transparent 2px), radial-gradient(circle at 70% 55%,#38220F 1px,transparent 1.5px) var(--wood); }
+    .cedar i:first-child { height:4px; background:#43423E; align-self:end; }
+
     .makers { background:var(--moss); color:var(--bg); }
     .maker-grid { display:grid; grid-template-columns:1fr 1fr; gap:4rem; }
     .maker { display:grid; grid-template-columns:.8fr 1fr; gap:1.5rem; align-items:end; }
-    .maker-img { aspect-ratio:4/5; overflow:hidden; border:1px solid rgba(245,237,222,.28); }
-    .maker h3 { font-family:var(--font-serif); font-size:2.6rem; line-height:.9; margin-bottom:.8rem; }
-    .maker p { color:rgba(245,237,222,.72); }
-    .spec-sheet { font-family:var(--font-mono); background:#eadcc8; border:1px solid var(--border); padding:1.25rem; display:grid; grid-template-columns:repeat(2,1fr); gap:.8rem 2rem; }
-    .repair-note { margin-top:2rem; display:grid; grid-template-columns:1fr 1fr 1fr; border:1px solid var(--border); border-left:0; font-family:var(--font-mono); }
-    .repair-note div { border-left:1px solid var(--border); padding:1rem; min-height:140px; background:#eadcc8; }
-    .repair-note b { display:block; color:var(--rust); margin-bottom:.6rem; }
-    .simple { padding:2rem clamp(1rem,4vw,3rem); display:flex; justify-content:space-between; color:var(--muted); font-family:var(--font-mono); font-size:.78rem; }
-    .reveal { opacity:0; transition:opacity .6s; } .reveal.in { opacity:1; }
-    @media (max-width:820px) { .mast-main,.hero-editorial,.process-grid,.maker-grid,.maker,.spec-sheet,.repair-note{grid-template-columns:1fr}.mast-main p,.mast-main p:last-child{text-align:center}.hero-editorial{grid-template-areas:"main" "quote" "suba" "subb"}.main-img,.sub-a,.sub-b,.process-img{min-height:0;aspect-ratio:4/3}.row{grid-template-columns:1fr 1fr; gap:.4rem}.row.head{display:none}.simple{display:block} }
+    .maker-img { aspect-ratio:4/5; border:1px solid rgb(245 237 222 / .28); background:rgb(31 24 16 / .25); overflow:hidden; }
+    .maker h3 { font-family:var(--font-serif); font-weight:400; font-size:2.6rem; line-height:1.02; margin-bottom:.8rem; }
+    .maker p { color:var(--on-moss); line-height:1.8; }
+
+    .spec-sheet { font-family:var(--font-mono); background:var(--tile); border:1px solid var(--border); padding:1.25rem 1rem; display:grid; grid-template-columns:repeat(2,1fr); gap:.8rem 2rem; }
+    .repair-note { margin-top:2rem; display:grid; grid-template-columns:repeat(3,1fr); gap:1px; border:1px solid var(--border); background:var(--border); font-family:var(--font-mono); }
+    .repair-note div { padding:1.25rem 1rem; background:var(--tile); }
+    .repair-note b { display:block; font-weight:600; color:var(--rust); margin-bottom:.6rem; }
+    .simple { padding:2rem var(--edge); display:flex; flex-wrap:wrap; justify-content:space-between; gap:.25rem 1rem; color:var(--muted); font-family:var(--font-mono); font-size:.8125rem; }
+
+    @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
+
+    @media (max-width:820px) {
+      :root { --sec:3.5rem; }
+      .folio { padding-block:.5rem .4rem; }
+      .masthead { align-items:center; gap:.5rem; padding-block:.5rem .6rem; }
+      .masthead span + span { margin-top:.2rem; }
+      .hero-editorial, .process-grid, .maker-grid, .maker, .spec-sheet, .repair-note { grid-template-columns:1fr; }
+      .hero-editorial { grid-template-rows:none; grid-template-areas:"main" "quote" "suba" "subb"; padding-block:1rem; }
+      .main-img, .sub-b, .process-img { aspect-ratio:4/3; }
+      .sub-a { aspect-ratio:1; }
+      .process-grid { gap:1.25rem; }
+      .catalog-list, .catalog-list tbody { display:block; }
+      .catalog-list thead { display:none; }
+      .catalog-list tr { grid-template:"no price" "name name" "mat mat" "lead size" / 1fr auto; gap:.35rem 1rem; }
+      .catalog-list td:nth-child(1) { grid-area:no; }
+      .catalog-list td:nth-child(2) { grid-area:name; font-size:1.125rem; font-weight:600; }
+      .catalog-list td:nth-child(3) { grid-area:mat; }
+      .catalog-list td:nth-child(4) { grid-area:price; text-align:right; }
+      .catalog-list td:nth-child(5) { grid-area:lead; }
+      .catalog-list td:nth-child(6) { grid-area:size; text-align:right; }
+      .catalog-list td:nth-child(n+5) { color:var(--muted); font-size:.875rem; }
+      .maker-grid { gap:3rem; }
+      .maker { gap:1.25rem; }
+    }
   </style>
 </head>
 <body>
-  <header class="masthead"><div class="mast-top"><span>Issue 001 / Spring 2026</span><span>Made in Hida, Japan</span></div><div class="mast-main"><p>Maker: Naruse Woodworks<br>Established 1984</p><h1 class="brand">BURL</h1><p><a href="#catalog">Catalog</a> / <a href="#makers">Makers</a><br>Fictional workshop</p></div></header>
-  <main>
-    <section class="hero-editorial"><div class="tile main-img"><img src="https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?auto=format&fit=crop&w=1200&q=80" alt="Wood workshop table"></div><blockquote class="tile quote">The mark of the hand is not a flaw.<span>It is the receipt.</span></blockquote><div class="tile sub-a"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="Wood chair detail"></div><div class="tile sub-b"><img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=80" alt="Timber texture"></div></section>
-    <section class="section process"><h2>Three<br>Hands<br>Before<br>Finish.</h2><div class="process-grid"><p>木を読む。節、割れ、反りを欠点ではなく構造として見る。BURLは、木の瘤が作る不規則な美しさをそのまま家具へ残す架空工房です。</p><div class="process-img reveal"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80" alt="Workshop process"></div><p>削る、組む、磨く。工程の速度を上げず、注文書のように仕様を明記することで、クラフトの誠実さをUIに変えます。</p></div></section>
-    <section class="section catalog" id="catalog"><h2>Order<br>Catalogue</h2><div class="catalog-list reveal"><div class="row head"><span>No.</span><span>Name</span><span>Material</span><span>Price</span><span>Lead Time</span><span>Size</span></div><div class="row"><span>BR-01</span><span>Burl Dining Chair</span><span>Oak / paper cord</span><span>¥86,000</span><span>8 weeks</span><span>W480 D520</span></div><div class="row"><span>BR-02</span><span>Stump Low Table</span><span>Walnut burl</span><span>¥132,000</span><span>10 weeks</span><span>W900 D620</span></div><div class="row"><span>BR-03</span><span>Joinery Bench</span><span>Chestnut</span><span>¥118,000</span><span>9 weeks</span><span>W1400 D380</span></div><div class="row"><span>BR-04</span><span>Tool Cabinet</span><span>Cedar / iron</span><span>¥164,000</span><span>12 weeks</span><span>W880 H1280</span></div></div></section>
-    <section class="section makers" id="makers"><h2>Makers</h2><div class="maker-grid"><article class="maker reveal"><div class="maker-img"><img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=800&q=80" alt="Maker portrait"></div><div><h3>Koji<br>Naruse</h3><p>飛騨で40年、椅子の構造と修理を専門にする木工職人。見えない接合部に時間をかける。</p></div></article><article class="maker reveal"><div class="maker-img"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" alt="Maker portrait"></div><div><h3>Mina<br>Sakai</h3><p>仕上げと検品を担当。木目、手触り、経年変化を製品ごとに記録する。</p></div></article></div></section>
-    <section class="section"><h2>Spec<br>Sheet</h2><div class="spec-sheet reveal"><span>JOINT: MORTISE / TENON</span><span>FINISH: OIL WAX</span><span>WOOD: DOMESTIC HARDWOOD</span><span>REPAIR: AVAILABLE</span><span>VARIATION: ACCEPTED</span><span>STATUS: FICTIONAL DESIGN STUDY</span></div><div class="repair-note reveal"><div><b>01 REPAIR</b>座面張り替え、脚部再調整、再研磨に対応。</div><div><b>02 TAKE BACK</b>破損品は工房へ戻し、部材として再利用する設計。</div><div><b>03 RECORD</b>製品ごとに木材、工程、仕上げ日を記録する。</div></div></section>
+  <a class="skip" href="#main">本文へ</a>
+  <p class="folio"><span>Issue 001 / Spring 2026</span><span>Made in Hida, Japan</span></p>
+  <header class="masthead">
+    <p>Maker:<br>Naruse Woodworks</p>
+    <h1 class="brand">BURL</h1>
+    <p><span>Established 1984</span><span>Fictional workshop</span></p>
+  </header>
+  <nav class="toc" aria-label="ページ内">
+    <a href="#process">Process</a>
+    <a href="#catalog">Catalogue</a>
+    <a href="#makers">Makers</a>
+    <a href="#spec">Spec</a>
+  </nav>
+  <main id="main">
+    <section class="hero-editorial">
+      <div class="tile main-img"><img src="https://images.unsplash.com/photo-1590880795696-20c7dfadacde?auto=format&fit=crop&w=1200&q=75" srcset="https://images.unsplash.com/photo-1590880795696-20c7dfadacde?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1590880795696-20c7dfadacde?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1590880795696-20c7dfadacde?auto=format&fit=crop&w=1200&q=75 1200w, https://images.unsplash.com/photo-1590880795696-20c7dfadacde?auto=format&fit=crop&w=1600&q=75 1600w" sizes="(max-width:820px) 100vw, 73vw" alt="窓から光の入る木の工房。作業台に手道具が並ぶ" fetchpriority="high"></div>
+      <blockquote class="tile quote" lang="en"><p>The mark of the hand is not a flaw.</p><p>It is the receipt.</p></blockquote>
+      <div class="tile sub-a"><img src="https://images.unsplash.com/photo-1650476524564-f94dc9669067?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1650476524564-f94dc9669067?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1650476524564-f94dc9669067?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1650476524564-f94dc9669067?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width:820px) 92vw, 45vw" alt="背に細い丸棒を並べた木の椅子"></div>
+      <div class="tile sub-b"><img src="https://images.unsplash.com/photo-1601597157392-0e1520c84036?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1601597157392-0e1520c84036?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1601597157392-0e1520c84036?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1601597157392-0e1520c84036?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width:820px) 92vw, 61vw" alt="木の瘤を挽いた板。渦を巻く木目に、小さな節が散る" loading="lazy" decoding="async"></div>
+    </section>
+    <section class="section process" id="process">
+      <h2 lang="en">Three<br>Hands<br>Before<br>Finish.</h2>
+      <div class="process-grid">
+        <p>木を読む。節、割れ、反りを欠点ではなく<span class="ph">構造として</span>見る。BURLは、木の瘤が作る<span class="ph">不規則な</span>美しさをそのまま家具へ残す<span class="ph">架空工房です。</span></p>
+        <div class="process-img"><img src="https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width:820px) 100vw, 60vw" alt="木屑の散る作業台で、板に鉛筆で線を引く手元" loading="lazy" decoding="async"></div>
+        <p>削る、組む、磨く。工程の速度を上げず、<span class="ph">注文書のように</span>仕様を明記することで、<span class="ph">クラフトの誠実さを</span>紙面で伝えます。</p>
+      </div>
+    </section>
+    <section class="section catalog" id="catalog">
+      <h2 id="catalog-title" lang="en">Order<br>Catalogue</h2>
+      <table class="catalog-list" aria-labelledby="catalog-title">
+        <thead><tr><th scope="col">No.</th><th scope="col">Name</th><th scope="col">Material</th><th scope="col">Price</th><th scope="col">Lead Time</th><th scope="col">Size</th></tr></thead>
+        <tbody>
+          <tr><td>BR-01</td><td>Burl Dining Chair</td><td class="mat oak"><span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>Oak / paper cord</td><td>¥86,000</td><td>8 weeks</td><td>W480 D520</td></tr>
+          <tr><td>BR-02</td><td>Stump Low Table</td><td class="mat walnut"><span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>Walnut burl</td><td>¥132,000</td><td>10 weeks</td><td>W900 D620</td></tr>
+          <tr><td>BR-03</td><td>Joinery Bench</td><td class="mat chestnut"><span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>Chestnut</td><td>¥118,000</td><td>9 weeks</td><td>W1400 D380</td></tr>
+          <tr><td>BR-04</td><td>Tool Cabinet</td><td class="mat cedar"><span class="stack" aria-hidden="true"><i></i><i></i><i></i></span>Cedar / iron</td><td>¥164,000</td><td>12 weeks</td><td>W880 H1280</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="section makers" id="makers">
+      <h2 lang="en">Makers</h2>
+      <div class="maker-grid">
+        <article class="maker">
+          <div class="maker-img"><img src="https://images.unsplash.com/photo-1779031242480-b3ee36ff9d02?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1779031242480-b3ee36ff9d02?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1779031242480-b3ee36ff9d02?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1779031242480-b3ee36ff9d02?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width:820px) 92vw, 20vw" alt="小さな鉋で、反りのある部材を削る手元" loading="lazy" decoding="async"></div>
+          <div><h3>Koji<br>Naruse</h3><p>飛騨で40年、椅子の構造と修理を専門にする木工職人。見えない接合部に<span class="ph">時間をかける。</span></p></div>
+        </article>
+        <article class="maker">
+          <div class="maker-img"><img src="https://images.unsplash.com/photo-1712171984469-656cb869d45b?auto=format&fit=crop&w=800&q=75" srcset="https://images.unsplash.com/photo-1712171984469-656cb869d45b?auto=format&fit=crop&w=480&q=75 480w, https://images.unsplash.com/photo-1712171984469-656cb869d45b?auto=format&fit=crop&w=800&q=75 800w, https://images.unsplash.com/photo-1712171984469-656cb869d45b?auto=format&fit=crop&w=1200&q=75 1200w" sizes="(max-width:820px) 92vw, 20vw" alt="木目の出た板に、布で油を擦り込む手元" loading="lazy" decoding="async"></div>
+          <div><h3>Mina<br>Sakai</h3><p>仕上げと検品を担当。木目、手触り、<span class="ph">経年変化を</span>製品ごとに記録する。</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="spec">
+      <h2 lang="en">Spec<br>Sheet</h2>
+      <div class="spec-sheet"><span>JOINT: MORTISE / TENON</span><span>FINISH: OIL WAX</span><span>WOOD: DOMESTIC HARDWOOD</span><span>REPAIR: AVAILABLE</span><span>VARIATION: ACCEPTED</span><span>STATUS: FICTIONAL DESIGN STUDY</span></div>
+      <div class="repair-note">
+        <div><b>01 REPAIR</b><p><span class="ph">座面張り替え、</span><span class="ph">脚部再調整、</span><span class="ph">再研磨に対応。</span></p></div>
+        <div><b>02 TAKE BACK</b><p><span class="ph">破損品は工房へ戻し、</span><span class="ph">部材として</span><span class="ph">再利用する設計。</span></p></div>
+        <div><b>03 RECORD</b><p><span class="ph">製品ごとに木材、工程、</span><span class="ph">仕上げ日を記録する。</span></p></div>
+      </div>
+    </section>
   </main>
   <footer class="simple"><span>© 2026 BURL WORKSHOP</span><span>Fictional artisan furniture catalogue</span></footer>
   <script>
-    const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.1 });
-    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    // はじめて見えたときと触れたときに、行の板が少し持ち上がり、下から順に落ちて重なり、止まる（動きの手本は UI Moments の Stack Blocks）
+    const stack = row => {
+      const boards = [...row.querySelectorAll('.stack i')].reverse();
+      if (boards.at(-1).getAnimations().length) return;
+      boards.forEach((board, n) => board.animate([
+        { transform:'translateY(0) scale(1)', easing:'cubic-bezier(.2,.8,.2,1)' },
+        { transform:`translateY(${-4 - n * 5}px) scale(1)`, offset:.36, easing:'cubic-bezier(.5,0,.75,0)' },
+        { transform:'translateY(0) scale(1)', offset:.7 },
+        { transform:'translateY(0) scale(1.05,.7)', offset:.82, easing:'ease-out' },
+        { transform:'translateY(0) scale(1)' }
+      ], 300 + n * 75));
+    };
+    if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+      const io = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => {
+        if (isIntersecting) { io.unobserve(target); stack(target); }
+      }), { rootMargin:'0px 0px -12%', threshold:1 });
+      document.querySelectorAll('.catalog-list tbody tr').forEach(row => { io.observe(row); row.addEventListener('pointerenter', () => stack(row)); });
+    }
   </script>
 </body>
 </html>
